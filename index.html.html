@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Burhani Collection — Gifts, Perfumes & Daily Essentials</title>
+  <meta name="description" content="Burhani Collection: Since 1996, Babra's trusted store for gifts, toys, perfumes, kitchenware, and daily essentials." />
+  
+  <!-- ? Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent: #d86a43;
+      --muted: #5b6573;
+      --text: #1f2937;
+      --bg1: #fdfbf9;
+      --bg2: #f7f4f1;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body {
+      font-family: "Poppins", system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, var(--bg1), var(--bg2));
+      line-height: 1.6;
+    }
+
+    .container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .brand { font-size: 28px; font-weight: 700; color: var(--accent); }
+    .tagline { color: var(--muted); font-size: 14px; }
+
+    /* Hero section */
+    .hero {
+      margin-top: 32px;
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    }
+    .hero img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      filter: brightness(0.75);
+    }
+    .hero-content {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: white;
+      max-width: 700px;
+      padding: 0 10px;
+    }
+    .hero-content h1 {
+      font-size: 34px;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+    .hero-content p { font-size: 16px; margin-bottom: 20px; }
+    .cta {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-primary:hover { opacity: 0.9; transform: translateY(-2px); }
+    .btn-outline {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid #fff;
+      color: #fff;
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.3); }
+
+    /* Intro section */
+    .intro {
+      text-align: center;
+      margin-top: 60px;
+      padding: 30px 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+    }
+    .intro h2 { color: var(--accent); margin-bottom: 12px; font-size: 26px; }
+    .intro p { color: var(--muted); max-width: 800px; margin: 0 auto; }
+
+    /* Product grid */
+    .products { margin-top: 50px; }
+    .products h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: var(--accent);
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+    .product-card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+    .product-card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .product-card:hover img {
+      transform: scale(1.05);
+    }
+    .product-info {
+      padding: 14px;
+      text-align: center;
+    }
+    .product-info h4 { margin-bottom: 4px; color: var(--accent); }
+    .product-info p { color: var(--muted); font-size: 13px; }
+
+    /* Contact section */
+    .contact {
+      margin-top: 60px;
+      background: linear-gradient(90deg, #fff, #f8f9fa);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+    }
+    .contact h3 { color: var(--accent); margin-bottom: 10px; }
+    .contact p { font-size: 14px; margin-bottom: 6px; }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      padding: 18px 0;
+      color: var(--muted);
+      font-size: 14px;
+      border-top: 1px solid #e2e8f0;
+    }
+    footer strong { color: var(--accent); }
+
+    @media (max-width: 600px) {
+      .hero-content h1 { font-size: 24px; }
+      .hero-content p { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div>
+        <div class="brand">Burhani Collection</div>
+        <div class="tagline">Since 1996 — Gifts, Perfumes & Daily Essentials</div>
+      </div>
+      <div>
+        <a class="btn btn-outline" href="tel:+919904952686">?? Call</a>
+        <a class="btn btn-outline" href="mailto:kutubvanparekh@gmail.com">?? Email</a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <img src="https://images.unsplash.com/photo-1607083206965-3a3b93184b06?auto=format&fit=crop&w=1200&q=80" alt="Gift store interior" />
+      <div class="hero-content">
+        <h1>Welcome to Burhani Collection</h1>
+        <p>Since 1996 — Babra’s trusted destination for premium gifts, toys, perfumes, kitchenware, and more under one roof.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://wa.me/919904952686" target="_blank">?? WhatsApp Order</a>
+          <a class="btn btn-outline" href="https://instagram.com/Burhani_collection01" target="_blank">?? Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro Section -->
+    <section class="intro">
+      <h2>About Burhani Collection</h2>
+      <p>
+        Established in <strong>1996</strong>, Burhani Collection has been serving Babra with an exclusive selection of gifts, perfumes, and household essentials for over two decades. 
+        Our philosophy is simple — bring style, utility, and joy into every home. Whether you’re searching for a thoughtful present, elegant home décor, or daily essentials, 
+        our curated range is designed to suit every occasion and lifestyle.
+      </p>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="products">
+      <h2>Popular Categories</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1607082349566-1873428c86e7?auto=format&fit=crop&w=600&q=80" alt="Gift items" />
+          <div class="product-info">
+            <h4>Gifts & Souvenirs</h4>
+            <p>Elegant and meaningful gifts for every celebration.</p>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1633102695621-bf4c3f6f4e9c?auto=format&fit=crop&w=600&q=80" alt="Toys" />
+          <div class="product-info">
+            <h4>Toys & Games</h4>
+            <p>Fun, educational, and creative toys for kids and families.</p>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1585386959984-a4155223fca3?auto=format&fit=crop&w=600&q=80" alt="Perfumes" />
+          <div class="product-info">
+            <h4>Perfumes & Attar</h4>
+            <p>Long-lasting fragrances to suit every mood and occasion.</p>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1613478372007-9d5b7b4a9a9b?auto=format&fit=crop&w=600&q=80" alt="Kitchenware" />
+          <div class="product-info">
+            <h4>Kitchenware</h4>
+            <p>Durable, stylish, and functional essentials for your kitchen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact">
+      <h3>Contact & Visit</h3>
+      <p><strong>Address:</strong> Near Shreeji Shopping Center, Main Bazar, Babra - 365421</p>
+      <p><strong>Phone:</strong> +91 99049 52686</p>
+      <p><strong>Hours:</strong> Mon–Sat, 9:30 AM – 9:30 PM</p>
+      <iframe src="https://www.google.com/maps?q=Near+Shreeji+Shopping+Center,+Main+Bazar,+Babra&output=embed" width="100%" height="220" style="border:0;border-radius:8px;" loading="lazy"></iframe>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Burhani Collection — All Rights Reserved</div>
+      <div>Credit: <strong>Mr. B_Ammar</strong></div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
